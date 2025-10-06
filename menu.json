@@ -1,0 +1,152 @@
+[
+    {
+        "platillo": "Bandeja Paisa",
+        "precio": 38000,
+        "tipo": "Plato Fuerte"
+    },
+    {
+        "platillo": "Ajiaco Santafereño",
+        "precio": 30000,
+        "tipo": "Plato Fuerte"
+    },
+    {
+        "platillo": "Cazuela de Mariscos",
+        "precio": 42000,
+        "tipo": "Plato Fuerte"
+    },
+    {
+        "platillo": "Arroz con Pollo",
+        "precio": 25000,
+        "tipo": "Plato Fuerte"
+    },
+    {
+        "platillo": "Carne a la Llanera",
+        "precio": 37000,
+        "tipo": "Plato Fuerte"
+    },
+    {
+        "platillo": "Pescado Frito con Patacón",
+        "precio": 34000,
+        "tipo": "Plato Fuerte"
+    },
+    {
+        "platillo": "Sancocho de Gallina",
+        "precio": 28000,
+        "tipo": "Plato Fuerte"
+    },
+    {
+        "platillo": "Sobrebarriga al Horno",
+        "precio": 32000,
+        "tipo": "Plato Fuerte"
+    },
+    {
+        "platillo": "Pollo a la Brasa",
+        "precio": 27000,
+        "tipo": "Plato Fuerte"
+    },
+    {
+        "platillo": "Lomo al Trapo",
+        "precio": 45000,
+        "tipo": "Plato Fuerte"
+    },
+    {
+        "platillo": "Empanadas de Carne",
+        "precio": 8000,
+        "tipo": "Entrada"
+    },
+    {
+        "platillo": "Arepitas con Queso",
+        "precio": 7000,
+        "tipo": "Entrada"
+    },
+    {
+        "platillo": "Chorizo Antioqueño",
+        "precio": 10000,
+        "tipo": "Entrada"
+    },
+    {
+        "platillo": "Papa Rellena",
+        "precio": 9000,
+        "tipo": "Entrada"
+    },
+    {
+        "platillo": "Patacones con Hogao",
+        "precio": 8500,
+        "tipo": "Entrada"
+    },
+    {
+        "platillo": "Chicharrón Crocante",
+        "precio": 15000,
+        "tipo": "Entrada"
+    },
+    {
+        "platillo": "Yuca Frita",
+        "precio": 7000,
+        "tipo": "Entrada"
+    },
+    {
+        "platillo": "Ceviche de Camarón",
+        "precio": 20000,
+        "tipo": "Entrada"
+    },
+    {
+        "platillo": "Tostones con Guacamole",
+        "precio": 12000,
+        "tipo": "Entrada"
+    },
+    {
+        "platillo": "Sopa de Verduras",
+        "precio": 15000,
+        "tipo": "Entrada"
+    },
+    {
+        "platillo": "Postre de Natas",
+        "precio": 12000,
+        "tipo": "Postre"
+    },
+    {
+        "platillo": "Flan de Coco",
+        "precio": 11000,
+        "tipo": "Postre"
+    },
+    {
+        "platillo": "Arroz con Leche",
+        "precio": 9000,
+        "tipo": "Postre"
+    },
+    {
+        "platillo": "Brevas con Arequipe",
+        "precio": 10000,
+        "tipo": "Postre"
+    },
+    {
+        "platillo": "Mousse de Maracuyá",
+        "precio": 13000,
+        "tipo": "Postre"
+    },
+    {
+        "platillo": "Brownie con Helado",
+        "precio": 14000,
+        "tipo": "Postre"
+    },
+    {
+        "platillo": "Tres Leches",
+        "precio": 12000,
+        "tipo": "Postre"
+    },
+    {
+        "platillo": "Cheesecake de Mora",
+        "precio": 13000,
+        "tipo": "Postre"
+    },
+    {
+        "platillo": "Helado Artesanal",
+        "precio": 10000,
+        "tipo": "Postre"
+    },
+    {
+        "platillo": "Tiramisú",
+        "precio": 15000,
+        "tipo": "Postre"
+    }
+]
